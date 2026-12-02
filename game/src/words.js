@@ -1,0 +1,53 @@
+// The word list: storm-and-sky words, split into the syllables the player
+// catches. Every word has 2 to 4 syllables, so every round asks the player to
+// read falling tiles and pick the one that continues the word — that reading
+// under pressure is the wordplay at the heart of the game.
+export const WORDS = [
+  { word: 'THUNDER', parts: ['THUN', 'DER'] },
+  { word: 'LIGHTNING', parts: ['LIGHT', 'NING'] },
+  { word: 'RAINBOW', parts: ['RAIN', 'BOW'] },
+  { word: 'TORNADO', parts: ['TOR', 'NA', 'DO'] },
+  { word: 'HURRICANE', parts: ['HUR', 'RI', 'CANE'] },
+  { word: 'VOLCANO', parts: ['VOL', 'CA', 'NO'] },
+  { word: 'AVALANCHE', parts: ['AV', 'A', 'LANCHE'] },
+  { word: 'BLIZZARD', parts: ['BLIZ', 'ZARD'] },
+  { word: 'CYCLONE', parts: ['CY', 'CLONE'] },
+  { word: 'MONSOON', parts: ['MON', 'SOON'] },
+  { word: 'TEMPEST', parts: ['TEM', 'PEST'] },
+  { word: 'CLOUDBURST', parts: ['CLOUD', 'BURST'] },
+  { word: 'DOWNPOUR', parts: ['DOWN', 'POUR'] },
+  { word: 'DRIZZLE', parts: ['DRIZ', 'ZLE'] },
+  { word: 'FOGHORN', parts: ['FOG', 'HORN'] },
+  { word: 'HAILSTORM', parts: ['HAIL', 'STORM'] },
+  { word: 'SNOWFALL', parts: ['SNOW', 'FALL'] },
+  { word: 'WILDFIRE', parts: ['WILD', 'FIRE'] },
+  { word: 'EARTHQUAKE', parts: ['EARTH', 'QUAKE'] },
+  { word: 'TSUNAMI', parts: ['TSU', 'NA', 'MI'] },
+  { word: 'WHIRLWIND', parts: ['WHIRL', 'WIND'] },
+  { word: 'SUNSHINE', parts: ['SUN', 'SHINE'] },
+  { word: 'MOONLIGHT', parts: ['MOON', 'LIGHT'] },
+  { word: 'STARLIGHT', parts: ['STAR', 'LIGHT'] },
+  { word: 'FIREFLY', parts: ['FIRE', 'FLY'] },
+  { word: 'BUTTERFLY', parts: ['BUT', 'TER', 'FLY'] },
+  { word: 'LADYBUG', parts: ['LA', 'DY', 'BUG'] },
+  { word: 'RAINCOAT', parts: ['RAIN', 'COAT'] },
+  { word: 'UMBRELLA', parts: ['UM', 'BREL', 'LA'] },
+  { word: 'PUDDLE', parts: ['PUD', 'DLE'] },
+  { word: 'MEADOW', parts: ['MEAD', 'OW'] },
+  { word: 'RIVER', parts: ['RIV', 'ER'] },
+  { word: 'OCEAN', parts: ['O', 'CEAN'] },
+  { word: 'ISLAND', parts: ['IS', 'LAND'] },
+  { word: 'MOUNTAIN', parts: ['MOUN', 'TAIN'] },
+  { word: 'VALLEY', parts: ['VAL', 'LEY'] },
+  { word: 'FOREST', parts: ['FOR', 'EST'] },
+  { word: 'DESERT', parts: ['DES', 'ERT'] },
+  { word: 'GLACIER', parts: ['GLA', 'CIER'] },
+  { word: 'COMET', parts: ['COM', 'ET'] },
+  { word: 'METEOR', parts: ['ME', 'TE', 'OR'] },
+  { word: 'ECLIPSE', parts: ['E', 'CLIPSE'] },
+  { word: 'AURORA', parts: ['AU', 'RO', 'RA'] },
+  { word: 'ZEPHYR', parts: ['ZEPH', 'YR'] },
+];
+
+// Every syllable any word can drop, the pool distractors are drawn from.
+export const ALL_SYLLABLES = [...new Set(WORDS.flatMap((w) => w.parts))];
